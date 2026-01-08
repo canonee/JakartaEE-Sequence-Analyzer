@@ -1,0 +1,97 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-classpath
+'C:/Users/jbodu/.m2/repository/jakarta/platform/jakarta.jakartaee-api/10.0.0/jakarta.jakartaee-api-10.0.0.jar;C:/Users/jbodu/.m2/repository/jakarta/platform/jakarta.jakartaee-web-api/10.0.0/jakarta.jakartaee-web-api-10.0.0.jar;C:/Users/jbodu/.m2/repository/jakarta/servlet/jakarta.servlet-api/6.0.0/jakarta.servlet-api-6.0.0.jar;C:/Users/jbodu/.m2/repository/jakarta/servlet/jsp/jakarta.servlet.jsp-api/3.1.0/jakarta.servlet.jsp-api-3.1.0.jar;C:/Users/jbodu/.m2/repository/jakarta/el/jakarta.el-api/5.0.1/jakarta.el-api-5.0.1.jar;C:/Users/jbodu/.m2/repository/jakarta/servlet/jsp/jstl/jakarta.servlet.jsp.jstl-api/3.0.0/jakarta.servlet.jsp.jstl-api-3.0.0.jar;C:/Users/jbodu/.m2/repository/jakarta/faces/jakarta.faces-api/4.0.1/jakarta.faces-api-4.0.1.jar;C:/Users/jbodu/.m2/repository/jakarta/ws/rs/jakarta.ws.rs-api/3.1.0/jakarta.ws.rs-api-3.1.0.jar;C:/Users/jbodu/.m2/repository/jakarta/websocket/jakarta.websocket-api/2.1.0/jakarta.websocket-api-2.1.0.jar;C:/Users/jbodu/.m2/repository/jakarta/websocket/jakarta.websocket-client-api/2.1.0/jakarta.websocket-client-api-2.1.0.jar;C:/Users/jbodu/.m2/repository/jakarta/json/jakarta.json-api/2.1.0/jakarta.json-api-2.1.0.jar;C:/Users/jbodu/.m2/repository/jakarta/json/bind/jakarta.json.bind-api/3.0.0/jakarta.json.bind-api-3.0.0.jar;C:/Users/jbodu/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar;C:/Users/jbodu/.m2/repository/jakarta/ejb/jakarta.ejb-api/4.0.1/jakarta.ejb-api-4.0.1.jar;C:/Users/jbodu/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar;C:/Users/jbodu/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar;C:/Users/jbodu/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar;C:/Users/jbodu/.m2/repository/jakarta/interceptor/jakarta.interceptor-api/2.1.0/jakarta.interceptor-api-2.1.0.jar;C:/Users/jbodu/.m2/repository/jakarta/enterprise/jakarta.enterprise.cdi-api/4.0.1/jakarta.enterprise.cdi-api-4.0.1.jar;C:/Users/jbodu/.m2/repository/jakarta/enterprise/jakarta.enterprise.lang-model/4.0.1/jakarta.enterprise.lang-model-4.0.1.jar;C:/Users/jbodu/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar;C:/Users/jbodu/.m2/repository/jakarta/authentication/jakarta.authentication-api/3.0.0/jakarta.authentication-api-3.0.0.jar;C:/Users/jbodu/.m2/repository/jakarta/security/enterprise/jakarta.security.enterprise-api/3.0.0/jakarta.security.enterprise-api-3.0.0.jar;C:/Users/jbodu/.m2/repository/jakarta/jms/jakarta.jms-api/3.1.0/jakarta.jms-api-3.1.0.jar;C:/Users/jbodu/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.0/jakarta.activation-api-2.1.0.jar;C:/Users/jbodu/.m2/repository/jakarta/mail/jakarta.mail-api/2.1.0/jakarta.mail-api-2.1.0.jar;C:/Users/jbodu/.m2/repository/jakarta/resource/jakarta.resource-api/2.1.0/jakarta.resource-api-2.1.0.jar;C:/Users/jbodu/.m2/repository/jakarta/authorization/jakarta.authorization-api/2.1.0/jakarta.authorization-api-2.1.0.jar;C:/Users/jbodu/.m2/repository/jakarta/batch/jakarta.batch-api/2.1.1/jakarta.batch-api-2.1.1.jar;C:/Users/jbodu/.m2/repository/javax/servlet/servlet-api/3.0-alpha-1/servlet-api-3.0-alpha-1.jar;C:/Users/jbodu/.m2/repository/com/guicedee/services/javax.servlet-api/1.0.9.14-jre14/javax.servlet-api-1.0.9.14-jre14.jar;C:/Users/jbodu/.m2/repository/org/projectlombok/lombok/1.18.34/lombok-1.18.34.jar;C:/Users/jbodu/.m2/repository/com/google/guava/guava/33.3.1-jre/guava-33.3.1-jre.jar;C:/Users/jbodu/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar;C:/Users/jbodu/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:/Users/jbodu/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar;C:/Users/jbodu/.m2/repository/org/checkerframework/checker-qual/3.43.0/checker-qual-3.43.0.jar;C:/Users/jbodu/.m2/repository/com/google/errorprone/error_prone_annotations/2.28.0/error_prone_annotations-2.28.0.jar;C:/Users/jbodu/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar;C:/Users/jbodu/.m2/repository/org/apache/derbyclient/derby-client/10.14.2.0/derby-client-10.14.2.0.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'11'
+-sourcepath
+'C:/Users/jbodu/Documents/NetBeansProjects/Zadanie8web/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/jbodu/Documents/NetBeansProjects/Zadanie8web/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Zadanie8web-1.0-SNAPSHOT 1.0-SNAPSHOT API'
+-linkoffline
+'https://docs.oracle.com/en/java/javase/11/docs/api' 'C:/Users/jbodu/Documents/NetBeansProjects/Zadanie8web/target/javadoc-bundle-options'
+-use
+-version
+-windowtitle
+'Zadanie8web-1.0-SNAPSHOT 1.0-SNAPSHOT API'
+com.mycompany.zadanie8web.resources
+entity
+model
+service
+servlets
+C:\Users\jbodu\.m2\repository\jakarta\platform\jakarta.jakartaee-api\10.0.0\jakarta.jakartaee-api-10.0.0.jar = 1737391243278
+C:\Users\jbodu\.m2\repository\jakarta\platform\jakarta.jakartaee-web-api\10.0.0\jakarta.jakartaee-web-api-10.0.0.jar = 1737391244947
+C:\Users\jbodu\.m2\repository\jakarta\servlet\jakarta.servlet-api\6.0.0\jakarta.servlet-api-6.0.0.jar = 1737391243862
+C:\Users\jbodu\.m2\repository\jakarta\servlet\jsp\jakarta.servlet.jsp-api\3.1.0\jakarta.servlet.jsp-api-3.1.0.jar = 1737391243964
+C:\Users\jbodu\.m2\repository\jakarta\el\jakarta.el-api\5.0.1\jakarta.el-api-5.0.1.jar = 1737391243983
+C:\Users\jbodu\.m2\repository\jakarta\servlet\jsp\jstl\jakarta.servlet.jsp.jstl-api\3.0.0\jakarta.servlet.jsp.jstl-api-3.0.0.jar = 1737391243949
+C:\Users\jbodu\.m2\repository\jakarta\faces\jakarta.faces-api\4.0.1\jakarta.faces-api-4.0.1.jar = 1737391244791
+C:\Users\jbodu\.m2\repository\jakarta\ws\rs\jakarta.ws.rs-api\3.1.0\jakarta.ws.rs-api-3.1.0.jar = 1737391244849
+C:\Users\jbodu\.m2\repository\jakarta\websocket\jakarta.websocket-api\2.1.0\jakarta.websocket-api-2.1.0.jar = 1737391244214
+C:\Users\jbodu\.m2\repository\jakarta\websocket\jakarta.websocket-client-api\2.1.0\jakarta.websocket-client-api-2.1.0.jar = 1737391244274
+C:\Users\jbodu\.m2\repository\jakarta\json\jakarta.json-api\2.1.0\jakarta.json-api-2.1.0.jar = 1737391244430
+C:\Users\jbodu\.m2\repository\jakarta\json\bind\jakarta.json.bind-api\3.0.0\jakarta.json.bind-api-3.0.0.jar = 1737391244582
+C:\Users\jbodu\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar = 1737391244577
+C:\Users\jbodu\.m2\repository\jakarta\ejb\jakarta.ejb-api\4.0.1\jakarta.ejb-api-4.0.1.jar = 1737391244950
+C:\Users\jbodu\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar = 1737391244786
+C:\Users\jbodu\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar = 1737391246114
+C:\Users\jbodu\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar = 1737391246027
+C:\Users\jbodu\.m2\repository\jakarta\interceptor\jakarta.interceptor-api\2.1.0\jakarta.interceptor-api-2.1.0.jar = 1737391245839
+C:\Users\jbodu\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-api\4.0.1\jakarta.enterprise.cdi-api-4.0.1.jar = 1737391247131
+C:\Users\jbodu\.m2\repository\jakarta\enterprise\jakarta.enterprise.lang-model\4.0.1\jakarta.enterprise.lang-model-4.0.1.jar = 1737391246667
+C:\Users\jbodu\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar = 1737391246688
+C:\Users\jbodu\.m2\repository\jakarta\authentication\jakarta.authentication-api\3.0.0\jakarta.authentication-api-3.0.0.jar = 1737391246830
+C:\Users\jbodu\.m2\repository\jakarta\security\enterprise\jakarta.security.enterprise-api\3.0.0\jakarta.security.enterprise-api-3.0.0.jar = 1737391246928
+C:\Users\jbodu\.m2\repository\jakarta\jms\jakarta.jms-api\3.1.0\jakarta.jms-api-3.1.0.jar = 1737391249322
+C:\Users\jbodu\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.0\jakarta.activation-api-2.1.0.jar = 1737391249554
+C:\Users\jbodu\.m2\repository\jakarta\mail\jakarta.mail-api\2.1.0\jakarta.mail-api-2.1.0.jar = 1737391249767
+C:\Users\jbodu\.m2\repository\jakarta\resource\jakarta.resource-api\2.1.0\jakarta.resource-api-2.1.0.jar = 1737391249139
+C:\Users\jbodu\.m2\repository\jakarta\authorization\jakarta.authorization-api\2.1.0\jakarta.authorization-api-2.1.0.jar = 1737391249213
+C:\Users\jbodu\.m2\repository\jakarta\batch\jakarta.batch-api\2.1.1\jakarta.batch-api-2.1.1.jar = 1737391249519
+C:\Users\jbodu\.m2\repository\javax\servlet\servlet-api\3.0-alpha-1\servlet-api-3.0-alpha-1.jar = 1737392895916
+C:\Users\jbodu\.m2\repository\com\guicedee\services\javax.servlet-api\1.0.9.14-jre14\javax.servlet-api-1.0.9.14-jre14.jar = 1737392947177
+C:\Users\jbodu\.m2\repository\org\projectlombok\lombok\1.18.34\lombok-1.18.34.jar = 1732551800218
+C:\Users\jbodu\.m2\repository\com\google\guava\guava\33.3.1-jre\guava-33.3.1-jre.jar = 1733763609039
+C:\Users\jbodu\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar = 1733763676483
+C:\Users\jbodu\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar = 1733763677642
+C:\Users\jbodu\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar = 1733763676786
+C:\Users\jbodu\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar = 1733763678381
+C:\Users\jbodu\.m2\repository\com\google\errorprone\error_prone_annotations\2.28.0\error_prone_annotations-2.28.0.jar = 1733763677678
+C:\Users\jbodu\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar = 1733763677694
+C:\Users\jbodu\.m2\repository\org\apache\derbyclient\derby-client\10.14.2.0\derby-client-10.14.2.0.jar = 1738599368581
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\src\main\java = 1738600351324
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\allclasses-index.html = 1738677368115
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\allpackages-index.html = 1738677368132
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\copy.svg = 1738677368300
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\element-list = 1738677367651
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\help-doc.html = 1738677368255
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\index-all.html = 1738677368198
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\index.html = 1738677368088
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\jquery-ui.overrides.css = 1738677368473
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\member-search-index.js = 1738677368164
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\module-search-index.js = 1738677368146
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\overview-summary.html = 1738677368232
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\overview-tree.html = 1738677368071
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\package-search-index.js = 1738677368150
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\script.js = 1738677368289
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\search-page.js = 1738677368322
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\search.html = 1738677368215
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\search.js = 1738677368305
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\serialized-form.html = 1738677367849
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\stylesheet.css = 1738677368272
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\tag-search-index.js = 1738677368181
+C:\Users\jbodu\Documents\NetBeansProjects\Zadanie8web\target\reports\apidocs\type-search-index.js = 1738677368155

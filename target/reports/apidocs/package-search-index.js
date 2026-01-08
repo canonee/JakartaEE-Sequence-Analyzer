@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.mycompany.zadanie8web.resources"},{"l":"entity"},{"l":"model"},{"l":"service"},{"l":"servlets"}];updateSearchResults();

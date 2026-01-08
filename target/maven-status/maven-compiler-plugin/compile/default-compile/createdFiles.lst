@@ -1,0 +1,7 @@
+servlets\SequenceController.class
+entity\SequenceTypeEntity.class
+model\SequenceChecker.class
+service\SequenceRecordService.class
+com\mycompany\zadanie8web\resources\JakartaEE10Resource.class
+servlets\HistoryServlet.class
+entity\SequenceRecord.class
